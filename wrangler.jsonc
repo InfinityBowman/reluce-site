@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "reluce-site",
+  "compatibility_date": "2026-11-27",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash"
+  },
+  "routes": [
+    { "pattern": "relucebrowser.com", "custom_domain": true },
+    { "pattern": "www.relucebrowser.com", "custom_domain": true }
+  ]
+}
